@@ -24,7 +24,7 @@
 
 ### 1. Клонировать репозиторий
 ```bash
-git clone <>
+git clone <git@github.com:rustamnetologia/book_shop.git>
 cd books_project
 
 
@@ -106,4 +106,3 @@ python-dotenv — работа с переменными окружения
 bash
 pip install -r requirements.txt
 Лицензия
-Проект создан в учебных целях.
